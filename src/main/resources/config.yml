@@ -1,0 +1,24 @@
+mensagens:
+  prefixo: "&8[&bCore&8] &7"
+
+teleporte:
+  expira-segundos: 30          # tempo para aceitar um pedido de teleporte
+  espera-segundos: 5           # contagem na tela antes de teleportar
+  cancelar-ao-sofrer-dano: true
+  cancelar-ao-mover: false
+
+casas:
+  maximo: 3                    # use a permissao core.homes.<numero> para dar mais
+
+rtp:
+  raio-min: 200
+  raio-max: 5000
+
+cla:
+  max-membros: 20
+  tag-min: 2
+  tag-max: 5
+  convite-expira-segundos: 60
+
+chat:
+  formato-ativo: true          # [CARGO] [CLA] Nome » mensagem

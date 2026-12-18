@@ -1,0 +1,139 @@
+name: ServidorCore
+version: '1.0.0'
+main: com.servidor.core.CorePlugin
+api-version: '26.3'
+description: Teleportes estilo EssentialsX, cargos ao lado do nome, clas completos e /enderchest.
+commands:
+  tpa:
+    description: Pede para teleportar ate um jogador
+    usage: /tpa <jogador>
+    permission: core.teleport
+  tpahere:
+    description: Pede para um jogador teleportar ate voce
+    usage: /tpahere <jogador>
+    aliases: [tpaqui]
+    permission: core.teleport
+  tpaccept:
+    description: Aceita um pedido de teleporte
+    usage: /tpaccept [jogador]
+    aliases: [tpyes, tpaceitar]
+    permission: core.teleport
+  tpdeny:
+    description: Nega um pedido de teleporte
+    usage: /tpdeny [jogador]
+    aliases: [tpno, tpnegar]
+    permission: core.teleport
+  tpacancel:
+    description: Cancela seu pedido de teleporte
+    usage: /tpacancel
+    aliases: [tpcancel]
+    permission: core.teleport
+  tptoggle:
+    description: Liga/desliga o recebimento de pedidos
+    usage: /tptoggle
+    permission: core.teleport
+  tp:
+    description: Teleporte instantaneo (admin)
+    usage: /tp <jogador> | /tp <a> <b> | /tp <x> <y> <z>
+    permission: core.admin
+  tphere:
+    description: Puxa um jogador ate voce (admin)
+    usage: /tphere <jogador>
+    aliases: [s]
+    permission: core.admin
+  tppos:
+    description: Teleporta para coordenadas (admin)
+    usage: /tppos <x> <y> <z> [mundo]
+    permission: core.admin
+  tpall:
+    description: Puxa todos os jogadores ate voce (admin)
+    usage: /tpall
+    permission: core.admin
+  back:
+    description: Volta ao local anterior
+    usage: /back
+    permission: core.teleport
+  home:
+    description: Vai para uma casa
+    usage: /home [nome]
+    aliases: [casa]
+    permission: core.home
+  sethome:
+    description: Define uma casa
+    usage: /sethome [nome]
+    aliases: [setcasa]
+    permission: core.home
+  delhome:
+    description: Apaga uma casa
+    usage: /delhome <nome>
+    aliases: [delcasa]
+    permission: core.home
+  homes:
+    description: Lista suas casas
+    usage: /homes
+    aliases: [casas]
+    permission: core.home
+  spawn:
+    description: Vai para o spawn
+    usage: /spawn
+    permission: core.teleport
+  setspawn:
+    description: Define o spawn
+    usage: /setspawn
+    permission: core.admin
+  trocar:
+    description: Troca de itens com outro jogador
+    usage: /trocar <jogador>
+    aliases: [trade]
+    permission: core.trade
+  rtp:
+    description: Teleporte aleatorio
+    usage: /rtp
+    aliases: [wild]
+    permission: core.rtp
+  enderchest:
+    description: Abre o seu bau do fim
+    usage: /enderchest [jogador]
+    aliases: [ec, echest]
+    permission: core.enderchest
+  cargo:
+    description: Gerencia cargos
+    usage: /cargo <criar|deletar|prefixo|prioridade|dar|remover|lista|info>
+    aliases: [cargos, rank]
+    permission: core.cargo.admin
+  clan:
+    description: Sistema de clas
+    usage: /clan ajuda
+    aliases: [cla]
+    permission: core.clan
+  cc:
+    description: Chat do cla
+    usage: /cc <mensagem>
+    permission: core.clan
+  core:
+    description: Recarrega o plugin
+    usage: /core reload
+    permission: core.admin
+permissions:
+  core.teleport:
+    default: true
+  core.home:
+    default: true
+  core.rtp:
+    default: true
+  core.trade:
+    default: true
+  core.clan:
+    default: true
+  core.enderchest:
+    default: true
+  core.enderchest.others:
+    default: op
+  core.back.ondeath:
+    default: true
+  core.cargo.admin:
+    default: op
+  core.admin:
+    default: op
+  core.teleport.bypass-warmup:
+    default: op
